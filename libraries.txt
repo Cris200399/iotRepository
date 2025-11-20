@@ -1,0 +1,15 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+
+# Smart LifeWatching Device - Required Libraries
+# Author: Cristopher Rondon Añaños
+# Company: Smart LifeMonitor, Inc.
+# Date: November 19, 2024
+
+# HX711 Load Cell Amplifier Library
+# Used for weight measurement with load cell sensor
+HX711
+
+# LCD I2C Display Library
+# Used for 20x4 character LCD with I2C interface
+LiquidCrystal I2C
